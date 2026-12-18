@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home — Robotics Club</title>
+<meta name="claude:search" content="A multi-page website for a college robotics club with home, about, projects, members and contact pages. Each page opens on a black full-screen hero with a giant white word and a glossy 3D robot in front of it that follows the cursor, plus a spinning violet contact button. It resembles a bold dark portfolio landing page.">
+<meta name="description" content="The college robotics club — we design, build and compete with robots.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="wipe" aria-hidden="true"><i></i><i><span class="wipe-label">Robotics</span></i></div>
+<header class="site-head">
+  <a class="logo" href="index.html" data-label="Robotics" aria-label="Robotics Club home">
+    <span class="club-brand"><b>FLUX</b> ROBOTICS CLUB</span>
+    <span class="college-brand">
+      <img src="image/collegeLogo.jpeg" alt="College Logo" class="college-logo">
+      <span class="college-name">BST</span>
+    </span>
+  </a>
+  <nav class="nav" aria-label="Main"><a href="index.html" aria-current=page>Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="members.html">Members</a><a href="contact.html">Contact</a></nav>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+<nav class="menu" id="menu" aria-label="Mobile"><a href="index.html" aria-current=page>Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="members.html">Members</a><a href="contact.html">Contact</a></nav>
+<main>
+<section class="hero">
+  <h1 class="hero-title"><span class="mega">Robotics</span></h1>
+  <div class="robot" id="robot" aria-hidden="true"></div>
+  <div class="hero-foot">
+    <div class="stats">
+      <div class="stat"><strong data-count="25" data-suffix="+">0</strong><span>Active<br>members</span></div>
+      <div class="stat"><strong data-count="5" data-suffix="+">0</strong><span>Robots<br>built</span></div>
+      <div class="stat"><strong data-count="1" data-suffix="+">0</strong><span>Competition<br>awards</span></div>
+    </div>
+    <a class="ring" href="contact.html" data-label="Contact" aria-label="Join the club — contact us">
+      <svg class="txt" viewBox="0 0 128 128" aria-hidden="true"><defs><path id="circ" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs>
+        <text><textPath href="#circ">Join the club • Build robots • </textPath></text></svg>
+      <span class="core"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+    </a>
+    <p class="tag">A student club that designs, builds and races robots<br><a href="contact.html" data-label="Contact">Recruitment open</a></p>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div><span>Design</span><span>Build</span><span>Code</span><span>Compete</span><span>Repeat</span><span>Design</span><span>Build</span><span>Code</span><span>Compete</span><span>Repeat</span><span>Design</span><span>Build</span><span>Code</span><span>Compete</span><span>Repeat</span><span>Design</span><span>Build</span><span>Code</span><span>Compete</span><span>Repeat</span></div></div>
+
+<section class="band">
+  <div class="wrap split">
+    <div class="rv"><h2 class="h2">We turn ideas into moving machines</h2></div>
+    <div class="rv">
+      <p class="lead">From your first blinking LED to a full autonomous rover, this is where every student learns robotics and builds real products. We run monthly workshops, host 1-2 competitions every month, keep our lab stocked with tools and parts, and take teams to national competitions across the country.</p>
+      <p style="margin-top:26px"><a class="btn" href="about.html" data-label="About">More about us</a></p>
+      <p class="note">Ready to build? Join our community of makers, innovators, and future engineers.Ready to build? Join our community of makers, innovators, and future engineers.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="h2 rv">What we do</h2>
+    <div class="grid">
+      <article class="card rv"><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="13" y="13" width="6" height="6"/><path d="M12 4v4m8-4v4m-8 16v4m8-4v4M4 12h4m-4 8h4m16-8h4m-4 8h4"/></svg></div><h3>Electronics & embedded</h3><p>Circuit design, PCBs, sensors and microcontrollers — Arduino, ESP32 and STM32.</p></article>
+      <article class="card rv"><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10l-6 6 6 6m10-12l6 6-6 6M18 6l-4 20"/></svg></div><h3>Software & AI</h3><p>ROS 2, computer vision with OpenCV, path planning and machine learning on the edge.</p></article>
+      <article class="card rv"><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 27h12M12 27v-5l6-9 7 3"/><circle cx="18" cy="13" r="2"/><path d="M25 16l3-2m-3 2l2 3"/></svg></div><h3>Mechanical design</h3><p>CAD in Fusion 360 and SolidWorks, 3D printing, laser cutting and chassis fabrication.</p></article>
+      <article class="card rv"><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5h12v7a6 6 0 01-12 0V5zM10 8H5a4 4 0 004 5m13-5h5a4 4 0 01-4 5M16 18v5m-5 4h10"/></svg></div><h3>Competitions</h3><p>Teams for Robocon, e-Yantra, Smart India Hackathon and inter-college robo wars.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="foot-top"><h2 class="h2 rv">Featured projects</h2><a class="btn ghost rv" href="projects.html" data-label="Projects">All projects →</a></div>
+    <div class="grid">
+      <article class="card rv"><span class="status">Active</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="10" width="22" height="10" rx="3"/><circle cx="10" cy="24" r="3"/><circle cx="22" cy="24" r="3"/><path d="M16 10V5m-3 0h6"/></svg></div><h3>Atlas autonomous rover</h3><p>A six-wheel rover that maps the campus with LiDAR and drives itself between buildings.</p><div class="chips"><span class=chip>ROS 2</span><span class=chip>LiDAR</span><span class=chip>SLAM</span></div></article>
+      <article class="card rv"><span class="status done">Completed</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="7" cy="7" r="4"/><circle cx="25" cy="7" r="4"/><circle cx="7" cy="25" r="4"/><circle cx="25" cy="25" r="4"/><path d="M10 10l12 12M22 10L10 22"/><rect x="13" y="13" width="6" height="6" rx="1.5"/></svg></div><h3>Swift quadcopter</h3><p>A 250 mm racing drone with a custom flight controller and FPV camera.</p><div class="chips"><span class=chip>PX4</span><span class=chip>Carbon frame</span></div></article>
+      <article class="card rv"><span class="status">Active</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="11" y="3" width="10" height="8" rx="3"/><path d="M13 7h.01M19 7h.01"/><rect x="9" y="13" width="14" height="10" rx="3"/><path d="M9 15l-4 6m22-6l-4 6M13 23v6m6-6v6"/></svg></div><h3>Mitra humanoid</h3><p>A 1-metre humanoid that greets visitors and answers questions about the college.</p><div class="chips"><span class=chip>Servos</span><span class=chip>Speech</span><span class=chip>Python</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="h2 rv">Upcoming events</h2>
+    <ul class="list">
+      <li class="rv"><time>Jan 10</time><div><h3>Intro to Arduino workshop</h3><p>Hands-on for first-years. Kits provided — just bring a laptop.</p></div><span class="where">Robotics Lab</span></li>
+      <li class="rv"><time>Jan 24</time><div><h3>Line-follower race</h3><p>Build in teams of three, race on our new track. Prizes for the top three.</p></div><span class="where">Main Auditorium</span></li>
+      <li class="rv"><time>Feb 08</time><div><h3>ROS 2 bootcamp</h3><p>A two-day deep dive into robot software for second-years and above.</p></div><span class="where">CS Seminar Hall</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap rv">
+    <h2 class="h2">Join the crew</h2>
+    <p class="lead">No experience needed — just curiosity. Recruitment runs at the start of every semester.</p>
+    <a class="btn" href="contact.html" data-label="Contact">Apply to join</a>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-word" aria-hidden="true">Build.</p>
+      <div>
+        <div class="foot-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="members.html">Members</a><a href="contact.html">Contact</a></div>
+        <div class="foot-links" style="margin-top:14px"><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a></div>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>© <span data-year></span> Robotics Club, Your College Name</span><span>robotics.club@college.edu</span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script type="module" src="js/robot.js"></script>
+</body>
+</html>

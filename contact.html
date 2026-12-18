@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Robotics Club</title>
+<meta name="claude:search" content="A multi-page website for a college robotics club with home, about, projects, members and contact pages. Each page opens on a black full-screen hero with a giant white word and a glossy 3D robot in front of it that follows the cursor, plus a spinning violet contact button. It resembles a bold dark portfolio landing page.">
+<meta name="description" content="Contact the college robotics club or apply to join.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="wipe" aria-hidden="true"><i></i><i><span class="wipe-label">Contact</span></i></div>
+<header class="site-head">
+  <a class="logo" href="index.html" data-label="Robotics" aria-label="Robotics Club home"><b>RC</b> ROBOTICS CLUB</a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="members.html">Members</a><a href="contact.html" aria-current=page>Contact</a></nav>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+<nav class="menu" id="menu" aria-label="Mobile"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="members.html">Members</a><a href="contact.html" aria-current=page>Contact</a></nav>
+<main>
+<section class="hero">
+  <h1 class="hero-title"><span class="mega">Contact</span></h1>
+  <div class="robot" id="robot" aria-hidden="true"></div>
+  <div class="hero-foot">
+    <p class="hero-intro"><b>Say hello</b>Want to join, sponsor us or collaborate on a project? We read every message.</p>
+    <a class="ring" href="contact.html" data-label="Contact" aria-label="Join the club — contact us">
+      <svg class="txt" viewBox="0 0 128 128" aria-hidden="true"><defs><path id="circ" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs>
+        <text><textPath href="#circ">Join the club • Build robots • </textPath></text></svg>
+      <span class="core"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+    </a>
+    <a class="scroll-cue" href="#write">Scroll</a>
+  </div>
+</section>
+
+<section class="band" id="write">
+  <div class="wrap split">
+    <div class="rv">
+      <h2 class="h2">Get in touch</h2>
+      <dl class="info" style="margin-top:34px">
+        <div><dt>Email</dt><dd><a href="mailto:robotics.club@college.edu">robotics.club@college.edu</a></dd></div>
+        <div><dt>Lab</dt><dd>Robotics Lab, Room 204, Electronics Block</dd></div>
+        <div><dt>Open hours</dt><dd>Mon – Fri, 4 pm – 8 pm</dd></div>
+        <div><dt>Follow</dt><dd><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a> · <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></dd></div>
+      </dl>
+      <p class="note">Names, numbers and dates on this page are sample content — replace them with your club's own.</p>
+    </div>
+    <form class="form rv" id="contact-form" data-to="robotics.club@college.edu" novalidate>
+      <div class="row">
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required><span class="err"></span></div>
+        <div class="field"><label for="f-email">College email</label><input id="f-email" name="email" type="email" autocomplete="email" required><span class="err"></span></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="f-year">Year & branch</label><input id="f-year" name="year" placeholder="e.g. 2nd yr, ECE"></div>
+        <div class="field"><label for="f-topic">I'm interested in</label>
+          <select id="f-topic" name="topic"><option>Joining the club</option><option>A workshop or event</option><option>Sponsorship</option><option>Collaborating on a project</option><option>Something else</option></select></div>
+      </div>
+      <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" required></textarea><span class="err"></span></div>
+      <div><button class="btn" type="submit">Send message</button></div>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <div class="rv"><h2 class="h2">FAQ</h2></div>
+    <div class="rv">
+      <details><summary>Do I need any experience to join?</summary><p>No. Most members start with zero robotics experience — our first-year workshops cover the basics.</p></details>
+      <details><summary>Which branches can join?</summary><p>Every branch and every year. Robots need mechanical, electrical, software and design skills, plus people who can run events.</p></details>
+      <details><summary>Is there a membership fee?</summary><p>Membership is free. Some workshops ask for a small fee to cover kits you get to keep.</p></details>
+      <details><summary>When is recruitment?</summary><p>At the start of every semester. Follow our Instagram to hear when applications open.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-word" aria-hidden="true">Build.</p>
+      <div>
+        <div class="foot-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="members.html">Members</a><a href="contact.html">Contact</a></div>
+        <div class="foot-links" style="margin-top:14px"><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a></div>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>© <span data-year></span> Robotics Club, Your College Name</span><span>robotics.club@college.edu</span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script type="module" src="js/robot.js"></script>
+</body>
+</html>

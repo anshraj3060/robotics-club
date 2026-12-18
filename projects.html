@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Robotics Club</title>
+<meta name="claude:search" content="A multi-page website for a college robotics club with home, about, projects, members and contact pages. Each page opens on a black full-screen hero with a giant white word and a glossy 3D robot in front of it that follows the cursor, plus a spinning violet contact button. It resembles a bold dark portfolio landing page.">
+<meta name="description" content="Robots built by the college robotics club: rovers, drones, humanoids and competition bots.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="wipe" aria-hidden="true"><i></i><i><span class="wipe-label">Projects</span></i></div>
+<header class="site-head">
+  <a class="logo" href="index.html" data-label="Robotics" aria-label="Robotics Club home"><b>RC</b> ROBOTICS CLUB</a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current=page>Projects</a><a href="members.html">Members</a><a href="contact.html">Contact</a></nav>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+<nav class="menu" id="menu" aria-label="Mobile"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current=page>Projects</a><a href="members.html">Members</a><a href="contact.html">Contact</a></nav>
+<main>
+<section class="hero">
+  <h1 class="hero-title"><span class="mega">Projects</span></h1>
+  <div class="robot" id="robot" aria-hidden="true"></div>
+  <div class="hero-foot">
+    <p class="hero-intro"><b>What we build</b>Rovers, drones, humanoids and competition bots — designed and built by students.</p>
+    <a class="ring" href="contact.html" data-label="Contact" aria-label="Join the club — contact us">
+      <svg class="txt" viewBox="0 0 128 128" aria-hidden="true"><defs><path id="circ" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs>
+        <text><textPath href="#circ">Join the club • Build robots • </textPath></text></svg>
+      <span class="core"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+    </a>
+    <a class="scroll-cue" href="#all">Scroll</a>
+  </div>
+</section>
+
+<section class="band" id="all">
+  <div class="wrap">
+    <h2 class="h2 rv">All projects</h2>
+    <p class="lead rv">Filter by area. Every project is open to new members — ask the project lead to join.</p>
+    <div class="filters" data-filters="#project-grid .card" role="group" aria-label="Filter projects">
+      <button data-f="all" aria-pressed="true">All</button>
+      <button data-f="autonomous" aria-pressed="false">Autonomous</button>
+      <button data-f="drones" aria-pressed="false">Drones</button>
+      <button data-f="humanoid" aria-pressed="false">Humanoid</button>
+      <button data-f="competition" aria-pressed="false">Competition</button>
+      <button data-f="iot" aria-pressed="false">IoT</button>
+    </div>
+    <div class="grid" id="project-grid">
+      <article class="card rv" data-tags="autonomous"><span class="status">Active</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="10" width="22" height="10" rx="3"/><circle cx="10" cy="24" r="3"/><circle cx="22" cy="24" r="3"/><path d="M16 10V5m-3 0h6"/></svg></div><h3>Atlas autonomous rover</h3><p>A six-wheel rover that maps the campus with LiDAR and drives itself between buildings.</p><div class="chips"><span class=chip>ROS 2</span><span class=chip>LiDAR</span><span class=chip>SLAM</span></div></article>
+      <article class="card rv" data-tags="drones"><span class="status done">Completed</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="7" cy="7" r="4"/><circle cx="25" cy="7" r="4"/><circle cx="7" cy="25" r="4"/><circle cx="25" cy="25" r="4"/><path d="M10 10l12 12M22 10L10 22"/><rect x="13" y="13" width="6" height="6" rx="1.5"/></svg></div><h3>Swift quadcopter</h3><p>A 250 mm racing drone with a custom flight controller and FPV camera.</p><div class="chips"><span class=chip>PX4</span><span class=chip>Carbon frame</span><span class=chip>FPV</span></div></article>
+      <article class="card rv" data-tags="humanoid"><span class="status">Active</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="11" y="3" width="10" height="8" rx="3"/><path d="M13 7h.01M19 7h.01"/><rect x="9" y="13" width="14" height="10" rx="3"/><path d="M9 15l-4 6m22-6l-4 6M13 23v6m6-6v6"/></svg></div><h3>Mitra humanoid</h3><p>A 1-metre humanoid that greets visitors and answers questions about the college.</p><div class="chips"><span class=chip>Servos</span><span class=chip>Speech</span><span class=chip>Python</span></div></article>
+      <article class="card rv" data-tags="autonomous"><span class="status done">Completed</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 27h12M12 27v-5l6-9 7 3"/><circle cx="18" cy="13" r="2"/><path d="M25 16l3-2m-3 2l2 3"/></svg></div><h3>Pick-and-place arm</h3><p>A 5-axis arm that sorts objects by colour on a conveyor using a camera.</p><div class="chips"><span class=chip>OpenCV</span><span class=chip>Stepper motors</span></div></article>
+      <article class="card rv" data-tags="competition"><span class="status done">Completed</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 22c6 0 6-12 13-12s7 12 13 12"/><rect x="12" y="4" width="8" height="6" rx="2"/></svg></div><h3>Bolt line follower</h3><p>PID-tuned line follower that won the inter-college race two years running.</p><div class="chips"><span class=chip>PID</span><span class=chip>Arduino</span><span class=chip>IR array</span></div></article>
+      <article class="card rv" data-tags="iot"><span class="status">Active</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="13" y="13" width="6" height="6"/><path d="M12 4v4m8-4v4m-8 16v4m8-4v4M4 12h4m-4 8h4m16-8h4m-4 8h4"/></svg></div><h3>Smart greenhouse</h3><p>Sensors and pumps that keep the campus greenhouse watered and logged online.</p><div class="chips"><span class=chip>ESP32</span><span class=chip>IoT</span><span class=chip>MQTT</span></div></article>
+      <article class="card rv" data-tags="drones"><span class="status">Active</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="7" cy="7" r="4"/><circle cx="25" cy="7" r="4"/><circle cx="7" cy="25" r="4"/><circle cx="25" cy="25" r="4"/><path d="M10 10l12 12M22 10L10 22"/><rect x="13" y="13" width="6" height="6" rx="1.5"/></svg></div><h3>Survey hexacopter</h3><p>A hexacopter that takes aerial photos of the campus for 3D mapping.</p><div class="chips"><span class=chip>ArduPilot</span><span class=chip>Photogrammetry</span></div></article>
+      <article class="card rv" data-tags="competition"><span class="status">Active</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5h12v7a6 6 0 01-12 0V5zM10 8H5a4 4 0 004 5m13-5h5a4 4 0 01-4 5M16 18v5m-5 4h10"/></svg></div><h3>Robocon 2026 bot</h3><p>Our entry for this year's Robocon theme, built by a 20-member team.</p><div class="chips"><span class=chip>Mechanisms</span><span class=chip>Pneumatics</span></div></article>
+      <article class="card rv" data-tags="competition"><span class="status done">Completed</span><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="10" width="22" height="10" rx="3"/><circle cx="10" cy="24" r="3"/><circle cx="22" cy="24" r="3"/><path d="M16 10V5m-3 0h6"/></svg></div><h3>Robo-war bot 'Crusher'</h3><p>A 15 kg combat robot with a vertical spinner weapon.</p><div class="chips"><span class=chip>Brushless</span><span class=chip>Hardox steel</span></div></article>
+    </div>
+    <p class="note">Names, numbers and dates on this page are sample content — replace them with your club's own.</p>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap rv">
+    <h2 class="h2">Got an idea?</h2>
+    <p class="lead">Pitch a project at our monthly ideas night. If it's ambitious, we'll help you build a team for it.</p>
+    <a class="btn" href="contact.html" data-label="Contact">Pitch a project</a>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-word" aria-hidden="true">Build.</p>
+      <div>
+        <div class="foot-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="members.html">Members</a><a href="contact.html">Contact</a></div>
+        <div class="foot-links" style="margin-top:14px"><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a></div>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>© <span data-year></span> Robotics Club, Your College Name</span><span>robotics.club@college.edu</span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script type="module" src="js/robot.js"></script>
+</body>
+</html>

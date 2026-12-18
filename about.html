@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Robotics Club</title>
+<meta name="claude:search" content="A multi-page website for a college robotics club with home, about, projects, members and contact pages. Each page opens on a black full-screen hero with a giant white word and a glossy 3D robot in front of it that follows the cursor, plus a spinning violet contact button. It resembles a bold dark portfolio landing page.">
+<meta name="description" content="Who we are: the story, mission and faculty of the college robotics club.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="wipe" aria-hidden="true"><i></i><i><span class="wipe-label">About</span></i></div>
+<header class="site-head">
+  <a class="logo" href="index.html" data-label="Robotics" aria-label="Robotics Club home"><b>RC</b> ROBOTICS CLUB</a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html" aria-current=page>About</a><a href="projects.html">Projects</a><a href="members.html">Members</a><a href="contact.html">Contact</a></nav>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+<nav class="menu" id="menu" aria-label="Mobile"><a href="index.html">Home</a><a href="about.html" aria-current=page>About</a><a href="projects.html">Projects</a><a href="members.html">Members</a><a href="contact.html">Contact</a></nav>
+<main>
+<section class="hero">
+  <h1 class="hero-title"><span class="mega">About us</span></h1>
+  <div class="robot" id="robot" aria-hidden="true"></div>
+  <div class="hero-foot">
+    <p class="hero-intro"><b>Who we are</b>A student-run club of builders, coders and tinkerers, founded in 2017.</p>
+    <a class="ring" href="contact.html" data-label="Contact" aria-label="Join the club — contact us">
+      <svg class="txt" viewBox="0 0 128 128" aria-hidden="true"><defs><path id="circ" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs>
+        <text><textPath href="#circ">Join the club • Build robots • </textPath></text></svg>
+      <span class="core"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+    </a>
+    <a class="scroll-cue" href="#story">Scroll</a>
+  </div>
+</section>
+
+<section class="band" id="story">
+  <div class="wrap split">
+    <div class="rv"><h2 class="h2">Our story</h2></div>
+    <div class="rv">
+      <p class="lead">The club started with six students, one borrowed soldering iron and a dream of building a robot for Robocon. Today we have our own lab, more than a hundred members across every branch, and a shelf of trophies we're quietly proud of.</p>
+      <p class="lead" style="margin-top:18px">Our mission is simple: give every student the chance to build something real, learn by failing fast, and represent the college on national stages.</p>
+      <p class="note">Names, numbers and dates on this page are sample content — replace them with your club's own.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="h2 rv">What members get</h2>
+    <div class="grid">
+      <article class="card rv"><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="8" y="8" width="16" height="16" rx="2"/><rect x="13" y="13" width="6" height="6"/><path d="M12 4v4m8-4v4m-8 16v4m8-4v4M4 12h4m-4 8h4m16-8h4m-4 8h4"/></svg></div><h3>24/7 lab access</h3><p>Tools, 3D printers, oscilloscopes and a parts library for club projects.</p></article>
+      <article class="card rv"><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10l-6 6 6 6m10-12l6 6-6 6M18 6l-4 20"/></svg></div><h3>Mentorship</h3><p>Seniors pair with first-years on every project, from first circuit to final demo.</p></article>
+      <article class="card rv"><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5h12v7a6 6 0 01-12 0V5zM10 8H5a4 4 0 004 5m13-5h5a4 4 0 01-4 5M16 18v5m-5 4h10"/></svg></div><h3>Competition teams</h3><p>Travel and registration funded for teams selected to represent the college.</p></article>
+      <article class="card rv"><div class="icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="11" y="3" width="10" height="8" rx="3"/><path d="M13 7h.01M19 7h.01"/><rect x="9" y="13" width="14" height="10" rx="3"/><path d="M9 15l-4 6m22-6l-4 6M13 23v6m6-6v6"/></svg></div><h3>Industry connections</h3><p>Talks, internships and lab visits with robotics companies and alumni.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="h2 rv">Milestones</h2>
+    <ul class="list">
+      <li class="rv"><span class="yr">2017</span><div><h3>Club founded</h3><p>Six students and one faculty advisor start meeting in a spare classroom.</p></div><span class="where"></span></li>
+      <li class="rv"><span class="yr">2019</span><div><h3>Our own lab</h3><p>The department gives us a dedicated robotics lab with workbenches and a 3D printer.</p></div><span class="where"></span></li>
+      <li class="rv"><span class="yr">2022</span><div><h3>First national podium</h3><p>Third place at a national Robocon round with our ball-throwing robot.</p></div><span class="where"></span></li>
+      <li class="rv"><span class="yr">2025</span><div><h3>100 members</h3><p>Membership passes 100 and we launch our humanoid project, Mitra.</p></div><span class="where"></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <div class="rv"><h2 class="h2">Faculty advisor</h2></div>
+    <div class="card rv" style="display:flex;gap:22px;align-items:center;flex-wrap:wrap">
+      <div class="avatar">RK</div>
+      <div><h3 style="margin:0">Dr. R. Krishnan</h3><p>Professor, Department of Electronics & Communication. Guides the club's research projects and competition teams.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-word" aria-hidden="true">Build.</p>
+      <div>
+        <div class="foot-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="members.html">Members</a><a href="contact.html">Contact</a></div>
+        <div class="foot-links" style="margin-top:14px"><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a></div>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>© <span data-year></span> Robotics Club, Your College Name</span><span>robotics.club@college.edu</span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script type="module" src="js/robot.js"></script>
+</body>
+</html>

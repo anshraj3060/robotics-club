@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Members — Robotics Club</title>
+<meta name="claude:search" content="A multi-page website for a college robotics club with home, about, projects, members and contact pages. Each page opens on a black full-screen hero with a giant white word and a glossy 3D robot in front of it that follows the cursor, plus a spinning violet contact button. It resembles a bold dark portfolio landing page.">
+<meta name="description" content="Meet the core team and members of the college robotics club.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="wipe" aria-hidden="true"><i></i><i><span class="wipe-label">Members</span></i></div>
+<header class="site-head">
+  <a class="logo" href="index.html" data-label="Robotics" aria-label="Robotics Club home"><b>RC</b> ROBOTICS CLUB</a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="members.html" aria-current=page>Members</a><a href="contact.html">Contact</a></nav>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+<nav class="menu" id="menu" aria-label="Mobile"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="members.html" aria-current=page>Members</a><a href="contact.html">Contact</a></nav>
+<main>
+<section class="hero">
+  <h1 class="hero-title"><span class="mega">Members</span></h1>
+  <div class="robot" id="robot" aria-hidden="true"></div>
+  <div class="hero-foot">
+    <div class="stats">
+      <div class="stat"><strong data-count="120" data-suffix="+">0</strong><span>Members</span></div>
+      <div class="stat"><strong data-count="4">0</strong><span>Teams</span></div>
+      <div class="stat"><strong data-count="9">0</strong><span>Branches</span></div>
+    </div>
+    <a class="ring" href="contact.html" data-label="Contact" aria-label="Join the club — contact us">
+      <svg class="txt" viewBox="0 0 128 128" aria-hidden="true"><defs><path id="circ" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs>
+        <text><textPath href="#circ">Join the club • Build robots • </textPath></text></svg>
+      <span class="core"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+    </a>
+    <a class="scroll-cue" href="#team">Scroll</a>
+  </div>
+</section>
+
+<section class="band" id="team">
+  <div class="wrap">
+    <h2 class="h2 rv">Meet the team</h2>
+    <p class="lead rv">The people who keep the lab running, the robots moving and the pizza ordered.</p>
+    <div class="filters" data-filters="#member-grid .card" role="group" aria-label="Filter members">
+      <button data-f="all" aria-pressed="true">Everyone</button>
+      <button data-f="core" aria-pressed="false">Core team</button>
+      <button data-f="mechanical" aria-pressed="false">Mechanical</button>
+      <button data-f="electronics" aria-pressed="false">Electronics</button>
+      <button data-f="software" aria-pressed="false">Software</button>
+      <button data-f="design" aria-pressed="false">Design & media</button>
+    </div>
+    <div class="grid" id="member-grid">
+      <article class="card person rv" data-tags="core"><div class="avatar">AS</div><h3>Aarav Sharma</h3><p class="role">President</p><p>4th yr, Mechanical</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+      <article class="card person rv" data-tags="core"><div class="avatar">DP</div><h3>Diya Patel</h3><p class="role">Vice President</p><p>4th yr, ECE</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+      <article class="card person rv" data-tags="core software"><div class="avatar">RM</div><h3>Rohan Mehta</h3><p class="role">Technical Head</p><p>3rd yr, CSE</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+      <article class="card person rv" data-tags="core"><div class="avatar">AI</div><h3>Ananya Iyer</h3><p class="role">Secretary</p><p>3rd yr, EEE</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+      <article class="card person rv" data-tags="mechanical"><div class="avatar">KS</div><h3>Kabir Singh</h3><p class="role">Mechanical Lead</p><p>3rd yr, Mechanical</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+      <article class="card person rv" data-tags="electronics"><div class="avatar">MN</div><h3>Meera Nair</h3><p class="role">Electronics Lead</p><p>3rd yr, ECE</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+      <article class="card person rv" data-tags="software"><div class="avatar">VG</div><h3>Vihaan Gupta</h3><p class="role">Software Lead</p><p>3rd yr, CSE</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+      <article class="card person rv" data-tags="design"><div class="avatar">IR</div><h3>Ishita Rao</h3><p class="role">Design & Media Lead</p><p>2nd yr, IT</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+      <article class="card person rv" data-tags="mechanical"><div class="avatar">AR</div><h3>Arjun Reddy</h3><p class="role">CAD Engineer</p><p>2nd yr, Mechanical</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+      <article class="card person rv" data-tags="electronics"><div class="avatar">SK</div><h3>Sneha Kulkarni</h3><p class="role">Embedded Developer</p><p>2nd yr, ECE</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+      <article class="card person rv" data-tags="software"><div class="avatar">AJ</div><h3>Aditya Joshi</h3><p class="role">Computer Vision</p><p>2nd yr, CSE</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+      <article class="card person rv" data-tags="design"><div class="avatar">PM</div><h3>Priya Menon</h3><p class="role">Events & Outreach</p><p>2nd yr, Civil</p><div class="links"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div></article>
+    </div>
+    <p class="note">Names, numbers and dates on this page are sample content — replace them with your club's own.</p>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap rv">
+    <h2 class="h2">Your face here</h2>
+    <p class="lead">We recruit every semester from all years and branches.</p>
+    <a class="btn" href="contact.html" data-label="Contact">Become a member</a>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-word" aria-hidden="true">Build.</p>
+      <div>
+        <div class="foot-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="members.html">Members</a><a href="contact.html">Contact</a></div>
+        <div class="foot-links" style="margin-top:14px"><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a></div>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>© <span data-year></span> Robotics Club, Your College Name</span><span>robotics.club@college.edu</span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script type="module" src="js/robot.js"></script>
+</body>
+</html>
