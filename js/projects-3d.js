@@ -162,7 +162,7 @@
   }
 
   /* ---------- state ---------- */
-  let pos = 0, ang = RM ? 0 : -90, idx = 0, shown = -1;
+  let pos = 0, ang = 0, idx = 0, shown = -1;
   let sv = 0, prevAng = ang, wStart = null, wTimer;
   let RR = 0, bl = 0, cc = 1, rest = 1;
   let wheelLocked = false, modalEl = null, hovered = false, active = true;
@@ -374,7 +374,7 @@
 
   /* ---------- info swap ---------- */
   let swap;
-  function schedule() {
+  function schedule(immediate) {
     clearTimeout(swap);
     info.classList.remove('go');
     info.classList.add('out');
@@ -384,7 +384,7 @@
     oc.style.setProperty('--ac', p.colors[0]);
     oc.style.setProperty('--fgc', p.colors[1]);
     if (cnt) cnt.textContent = `${pad(idx + 1)} / ${pad(N)}`;
-    swap = setTimeout(() => {
+    const renderInfo = () => {
       info.innerHTML =
         `<p class="p3d-meta">${pad(idx + 1)} / ${pad(N)} — ${p.category} — ${p.status}</p>` +
         `<h2 aria-label="${p.name}"><span aria-hidden="true">${split(p.name.toUpperCase())}</span></h2>` +
@@ -394,7 +394,9 @@
       info.classList.remove('out');
       void info.offsetWidth;
       info.classList.add('go');
-    }, shown < 0 ? 0 : 220);
+    };
+    if (immediate) renderInfo();
+    else swap = setTimeout(renderInfo, 220);
   }
 
   /* ---------- full-screen expand detail modal ---------- */
@@ -504,8 +506,9 @@
     });
     ticks.forEach((t, i) => t.classList.toggle('on', i === idx));
     if (idx !== shown) {
+      const immediate = shown < 0;
       shown = idx;
-      schedule();
+      schedule(immediate);
     }
   }
 
